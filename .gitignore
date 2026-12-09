@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec.bak
+# The model is downloaded by scripts/download_model.py (official Google URL, SHA-256 verified)
+models/*.task
+assets/icon.ico
+assets/icon.png
